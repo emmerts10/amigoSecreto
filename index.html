@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="bloque1">
+            <div class="bloque3">
+                <p>Ingresa un amigo secreto nuevo:</p>
+                <div class="ingresarDatos">
+                <input type="text" id="nuevoAmigo" class="container__input"/>
+                <button onclick="nuevoAmigo();" class="container__boton">Agregar</button>
+                </div>
+                <p id="textoAmigo"></p>
+            </div>
+            <div class="bloque4">
+                <div>
+                <button onclick="amigoSecreto();" class="container__boton botonAmigoSec">Amigo Secreto</button>
+                <button onclick="reiniciarJuego();" class="container__boton botonReini">Reinicia juego</button>
+                </div>  
+            </div>
+        </div>
+        <div class="bloque2">
+            <div>
+                <p>Lista de amigos:</p>
+                <ul id="listaAmigos">
+            </ul>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
